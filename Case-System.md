@@ -37,29 +37,30 @@ A case is represented with a primary data records, and several secondary record
 
 ### Evidence Record
 This represents an item of evidence. It's a pointer to another record in the system.
-* String mType;
-* String mReference;
-* String mAnnotation;
-* long mAddedAt;
-* String mAddedByLogin;
-* String mAddedByNickname;
+* String Type - indicates the type of record this evidence points to
+* String Reference - the unique key to identify this record
+* String Annotation - contextual information about this record
+* Time AddedAt - when the record was added to the case
+* String AddedByLogin - the login ID of the person adding the record
+* String AddedByNickname - the nickname at the time of the person adding the record
 
 ### Conversation Record
-* long mAddedAt;
-* String mAddedByLogin;
-* String mAddedByNickname;
-* String mText;
-* boolean mPublic;
+* Time AddedAt - when this response was added
+* String AddedByLogin - the login ID of the person adding the response
+* String AddedByNickname - the nickname at the time of the person adding the response
+* String Text - what they had to say
+* boolean PublicPlaintiff - true if this response can be seen by the plaintiff
+* boolean PublicDefendant - true if this response can be seen by the defendant
 
 ### Action Record
-* long mAddedAt;
-* String mAddedByLogin;
-* String mAddedByNickname;
-* String mActionType;
-* String mActionSubType;
-* String mDetail;
-* String mState;
-* long mActionedAt;
-* String mActionedByLogin;
-* String mActionedByNickname;
+* Time AddedAt - time this action was suggested
+* String AddedByLogin - login id of who suggested this action
+* String AddedByNickname - nickname at the time of who suggested this action
+* String ActionType - type of the action
+* String ActionSubType - sub type of the action
+* String Detail - specific information to carry out the action
+* String mState - if the action is pending, rejected or approved
+* Time ActionedAt - when the action was enacted
+* String ActionedByLogin - login ID of the person enacting the action
+* String ActionedByNickname - nickname at the time of the person enacting the action
 
