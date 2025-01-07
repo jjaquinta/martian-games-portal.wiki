@@ -65,8 +65,9 @@ This represents an item of evidence. It's a pointer to another record in the sys
 * String ActionedByNickname - nickname at the time of the person enacting the action
 
 ## State Diagram
+
 | State    | Transition 1 | Transition 2 | Transition 3 |
-| -------- | ------- |
+| -------- | ------- | ------- | ------- |
 | NEW      | Plaintiff -> Submit -> PENDING | Plaintiff -> Cancel -> CLOSED | |
 | PENDING  | Deputy -> Claim -> OPEN | Deputy -> Cancel -> CLOSED | |
 | OPEN     | Deputy -> Ready -> AWAITING | Deputy -> Cancel -> CLOSED | |
