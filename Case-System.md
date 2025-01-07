@@ -35,4 +35,31 @@ A case is represented with a primary data records, and several secondary record
 * List<Conversation> Conversation - list of the dialog between the parties in the case
 * List<Action> Actions - list of actions proposed or enacted to remediate this case
 
+### Evidence Record
+This represents an item of evidence. It's a pointer to another record in the system.
+* String mType;
+* String mReference;
+* String mAnnotation;
+* long mAddedAt;
+* String mAddedByLogin;
+* String mAddedByNickname;
+
+### Conversation Record
+* long mAddedAt;
+* String mAddedByLogin;
+* String mAddedByNickname;
+* String mText;
+* boolean mPublic;
+
+### Action Record
+* long mAddedAt;
+* String mAddedByLogin;
+* String mAddedByNickname;
+* String mActionType;
+* String mActionSubType;
+* String mDetail;
+* String mState;
+* long mActionedAt;
+* String mActionedByLogin;
+* String mActionedByNickname;
 
