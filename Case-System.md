@@ -29,8 +29,10 @@ A case is represented with a primary data records, and several secondary record
 | String | CreatedBy | the login id of the person who created the case | yes | no | yes |
 | String | PlaintiffLogin | the login id of the plaintiff | yes | no | yes |
 | String | PlaintiffNickname | the nickname of the plaintiff at the time of assignment | yes | no | yes |
-| String | DefendantLogin | the login id of the defendant | no | yes | no |
+| String | DefendantLogin | the login id of the defendant | no | yes | yes |
 | String | DefendantNickname | the nickname of the defendant at the time of assignment | no | yes | yes |
+| String | SupportLogin | the login id of the claiming admin | no | no | yes |
+| String | SupportNickname | the nickname of the claiming admin at the time of assignment | no | no | yes |
 | String | Title | title of the case | yes | no | yes |
 | String | Description | initial description of the case | yes | no | yes |
 | String | State | current state of the case in the workflow | yes | yes | yes |
